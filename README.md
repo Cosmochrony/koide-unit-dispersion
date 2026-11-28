@@ -4,7 +4,11 @@ J. Beau, Independent Researcher, France
 
 ## Status
 
-Working paper, v1.7. Concept DOI: [10.5281/zenodo.21109812](https://doi.org/10.5281/zenodo.21109812)
+Working paper, v1.8. Concept DOI: [10.5281/zenodo.21109812](https://doi.org/10.5281/zenodo.21109812)
+
+Version 1.8 corrects two attributions to Q14: the algebraic near miss lies in the linear-algebra model of Q14's
+Section 6 (model operators, not computed restrictions of the projected Dirac residue), and Q14's contrast with a spatial
+tangent reading is an interpretive contrast that Q14 does not construct. The results are unchanged.
 
 Source note (reconnaissance): it fixes a target invariant for the charged-lepton mass sector; it does
 not derive the masses.
